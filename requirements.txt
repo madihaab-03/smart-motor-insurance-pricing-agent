@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+lightgbm
+xgboost
+shap
+langgraph
+langchain-core
+langchain-google-genai
+streamlit
+fpdf2
+joblib
